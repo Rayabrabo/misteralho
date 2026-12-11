@@ -1,7 +1,7 @@
-:root{--bg:#070607;--bg2:#121011;--bor:#580B12;--red:#D71920;--gold:#FFB923;--ink:#fff;--mut:#b9b3b3;--line:rgba(255,255,255,.09);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+:root{--bg:#f7f1e3;--bg2:#fffdf5;--bor:#c1272d;--red:#c1272d;--gold:#ffc400;--ink:#17130f;--mut:#4a4238;--line:#e9dcc0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 *,*:before,*:after{box-sizing:inherit}html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-body:before{content:"";position:absolute;inset:0 0 auto;height:620px;background:radial-gradient(520px 320px at 50% 0,rgba(215,25,32,.38),transparent 70%),radial-gradient(420px 260px at 90% 120px,rgba(88,11,18,.55),transparent 70%);pointer-events:none}
+body:before{content:"";position:absolute;inset:0 0 auto;height:620px;background:radial-gradient(520px 320px at 50% 0,rgba(193,39,45,.18),transparent 70%),radial-gradient(420px 260px at 90% 120px,rgba(255,196,0,.35),transparent 70%);pointer-events:none}
 h1,h2,h3,.serif{font-family:Sora,Figtree,system-ui,sans-serif}
 .wrap{max-width:1120px;margin:0 auto;padding:0 18px;position:relative}
 header{text-align:center;padding:30px 0 10px;position:relative;animation:rise .8s both}
@@ -138,3 +138,52 @@ a.back{display:flex;align-items:center;justify-content:center;text-decoration:no
 #lst .row .rd{color:#3d3630}
 #lst .row .rp{background:#ffc400;color:#17130f;border-radius:999px;padding:6px 12px}
 #lst .row .chev{color:#c1272d}
+
+/* Linguagem visual completa do cardápio impresso em todo o site (creme, vermelho e amarelo).
+   Topo, busca, categorias, detalhe do produto e rodapé passam para a cara nova, mantendo a mesma estrutura, rotas e funções. */
+header:before{content:"";display:block;width:100vw;margin-left:calc(50% - 50vw);height:14px;background-color:#f7f1e3;background-image:linear-gradient(45deg,#c1272d 25%,transparent 25%),linear-gradient(-45deg,#c1272d 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#c1272d 75%),linear-gradient(-45deg,transparent 75%,#c1272d 75%);background-size:28px 28px;background-position:0 0,0 14px,14px -14px,-14px 0}
+header img.logo,footer img{background:#0a0909;border-radius:18px;padding:10px 14px}
+h1{color:#17130f}
+h1 em{background:linear-gradient(90deg,#c1272d,#ff6a3d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:#4a4238}
+.search{background:#fffdf5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23c1272d' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='9' cy='9' r='6'/%3E%3Cpath d='m14 14 4 4'/%3E%3C/svg%3E") no-repeat 18px center;border-color:#e9dcc0;color:#17130f;box-shadow:0 8px 20px -12px rgba(120,70,0,.35)}
+.search::placeholder{color:#8a8172}
+nav .wrap{background:rgba(255,253,245,.92);border-color:#e9dcc0;box-shadow:0 10px 30px -12px rgba(120,70,0,.35)}
+nav button{color:#4a4238}
+nav button:hover{color:#c1272d}
+nav button.on{background:#c1272d;color:#fff}
+#jump{background:rgba(247,241,227,.95)}
+.chips a,.chips button{background:#fffdf5;color:#4a4238;border:1px solid #e9dcc0}
+.chips a.on{background:#c1272d;color:#fff}
+.chips button:hover{color:#c1272d}
+.hint{background:rgba(255,196,0,.18);border-color:rgba(193,39,45,.4);color:#3a2f22}
+section h2{color:#c1272d}
+.note{color:#4a4238}
+.card{background:#fffdf5;border-color:#e9dcc0;box-shadow:0 8px 20px -12px rgba(120,70,0,.35)}
+.card:hover{border-color:rgba(193,39,45,.55);box-shadow:0 18px 40px -12px rgba(193,39,45,.35)}
+.card h3{color:#c1272d}
+.card .cat{color:#c1272d}
+.card p{color:#3d3630}
+.price{color:#17130f;background:#ffc400;border-radius:999px;padding:4px 12px;display:inline-block}
+.card.txt{background:radial-gradient(160px 120px at 100% 0,rgba(193,39,45,.12),transparent),#fffdf5}
+.more{border-color:rgba(193,39,45,.55);color:#c1272d;background:rgba(255,196,0,.12)}
+.card:hover .more{background:#c1272d;color:#fff}
+.chev{color:#c1272d}
+.pill{background:rgba(255,196,0,.25);color:#c1272d;border-color:rgba(193,39,45,.35)}
+.specs div{background:#fffdf5;border-color:#e9dcc0}
+.specs b{color:#c1272d}
+.detail h2{color:#17130f}
+.detail .desc{color:#3d3630}
+.detail .price{font-size:2.1rem;display:inline-block}
+.back{background:#c1272d;color:#fff;box-shadow:0 12px 30px -8px rgba(193,39,45,.55)}
+.appbar{background:rgba(247,241,227,.92);border-bottom-color:#e9dcc0}
+.appbar h2{color:#17130f}
+.ib{background:rgba(193,39,45,.1);color:#c1272d}
+.ifood .btn{background:#ffc400;color:#17130f}
+.ig{color:#c1272d}
+footer{background:linear-gradient(180deg,transparent,rgba(255,196,0,.18));border-top-color:#e9dcc0}
+footer p{color:#4a4238}
+footer .serif{color:#17130f}
+footer:after{content:"";display:block;width:100vw;margin:40px 0 -44px calc(50% - 50vw);height:14px;background-color:#f7f1e3;background-image:linear-gradient(45deg,#c1272d 25%,transparent 25%),linear-gradient(-45deg,#c1272d 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#c1272d 75%),linear-gradient(-45deg,transparent 75%,#c1272d 75%);background-size:28px 28px;background-position:0 0,0 14px,14px -14px,-14px 0}
+.banner{border-color:#e9dcc0}
+.empty{color:#4a4238}
